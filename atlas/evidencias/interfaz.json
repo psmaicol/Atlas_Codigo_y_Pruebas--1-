@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-25T18:46:23.942Z",
+  "browser": "134.0.6998.35",
+  "checks": [
+    "Registro de empresa",
+    "Login y creación de cliente",
+    "Edición de cliente",
+    "Creación de contrato",
+    "Sin desborde global a 320px",
+    "Sin desborde global a 768px",
+    "Sin desborde global a 1366px",
+    "Cierre de sesión"
+  ],
+  "status": "aprobado"
+}

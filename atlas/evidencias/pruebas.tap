@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: T01 RF-2 registro transaccional y duplicados
+ok 1 - T01 RF-2 registro transaccional y duplicados
+  ---
+  duration_ms: 305.73112
+  type: 'test'
+  ...
+# Subtest: T02 RF-1 login válido inválido y cookie
+ok 2 - T02 RF-1 login válido inválido y cookie
+  ---
+  duration_ms: 363.309686
+  type: 'test'
+  ...
+# Subtest: T03 SEG-2 hash con sales y contraseña no almacenada
+ok 3 - T03 SEG-2 hash con sales y contraseña no almacenada
+  ---
+  duration_ms: 262.282683
+  type: 'test'
+  ...
+# Subtest: T04 RF-4 CRUD filtro y eliminación lógica
+ok 4 - T04 RF-4 CRUD filtro y eliminación lógica
+  ---
+  duration_ms: 32.260506
+  type: 'test'
+  ...
+# Subtest: T05 RF-4 validación y paginación
+ok 5 - T05 RF-4 validación y paginación
+  ---
+  duration_ms: 105.460445
+  type: 'test'
+  ...
+# Subtest: T06 RF-3 RB-2 editor no escribe y se audita denegación
+ok 6 - T06 RF-3 RB-2 editor no escribe y se audita denegación
+  ---
+  duration_ms: 154.359196
+  type: 'test'
+  ...
+# Subtest: T07 SEG-4 aislamiento entre empresas
+ok 7 - T07 SEG-4 aislamiento entre empresas
+  ---
+  duration_ms: 19.985045
+  type: 'test'
+  ...
+# Subtest: T08 RF-5 límites de estado contractual
+ok 8 - T08 RF-5 límites de estado contractual
+  ---
+  duration_ms: 0.546879
+  type: 'test'
+  ...
+# Subtest: T09 RF-5 contrato válido fechas imposibles y cliente asociado
+ok 9 - T09 RF-5 contrato válido fechas imposibles y cliente asociado
+  ---
+  duration_ms: 13.306891
+  type: 'test'
+  ...
+# Subtest: T10 RF-5 documentos íntegros cifrados y aislados
+ok 10 - T10 RF-5 documentos íntegros cifrados y aislados
+  ---
+  duration_ms: 13.071369
+  type: 'test'
+  ...
+# Subtest: T11 SEG archivos inválidos y límite de tamaño
+ok 11 - T11 SEG archivos inválidos y límite de tamaño
+  ---
+  duration_ms: 131.354462
+  type: 'test'
+  ...
+# Subtest: T12 SEG-5 SQLi XSS y cabeceras
+ok 12 - T12 SEG-5 SQLi XSS y cabeceras
+  ---
+  duration_ms: 158.452663
+  type: 'test'
+  ...
+# Subtest: T13 SEG-5 CSRF y origen ajeno rechazados
+ok 13 - T13 SEG-5 CSRF y origen ajeno rechazados
+  ---
+  duration_ms: 5.902829
+  type: 'test'
+  ...
+# Subtest: T14 RF-6 auditoría sin secretos e inmutable por SQL normal
+ok 14 - T14 RF-6 auditoría sin secretos e inmutable por SQL normal
+  ---
+  duration_ms: 5.245077
+  type: 'test'
+  ...
+# Subtest: T15 RF-3 cambio de rol revoca sesión y baja impide ingreso
+ok 15 - T15 RF-3 cambio de rol revoca sesión y baja impide ingreso
+  ---
+  duration_ms: 239.489845
+  type: 'test'
+  ...
+# Subtest: T16 RF-1 cierre revoca sesión
+ok 16 - T16 RF-1 cierre revoca sesión
+  ---
+  duration_ms: 85.477985
+  type: 'test'
+  ...
+# Subtest: T17 SEG-9 expiración de sesión
+ok 17 - T17 SEG-9 expiración de sesión
+  ---
+  duration_ms: 75.256964
+  type: 'test'
+  ...
+# Subtest: T18 SEG control de intentos de acceso
+ok 18 - T18 SEG control de intentos de acceso
+  ---
+  duration_ms: 1148.596467
+  type: 'test'
+  ...
+# Subtest: T19 manejo de JSON malformado sin revelar detalles
+ok 19 - T19 manejo de JSON malformado sin revelar detalles
+  ---
+  duration_ms: 9.829526
+  type: 'test'
+  ...
+# Subtest: T20 persistencia e integridad referencial SQLite
+ok 20 - T20 persistencia e integridad referencial SQLite
+  ---
+  duration_ms: 1.331799
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3530.310954

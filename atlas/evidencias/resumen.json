@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-25T18:46:35.627Z",
+  "timezone": "UTC",
+  "node": "v24.22.1",
+  "platform": "linux",
+  "release": "5dab1f0613673dc2a7fac9c0f3d6b5671d91e4ba5df65f9d0d10d59be3059006",
+  "hashes": {
+    "eslint.config.mjs": "dd4f67a57f6d87a23b425e33f17b321dcbba6f80584c5a8c2aa4adb14b7890c0",
+    "package-lock.json": "8a6739d7a09b91f53cf931fe3a1f85b7e25040bbb5c4bf98f4f6f5729c7ab22f",
+    "package.json": "54af71ae176620b34c3df6eecaf9355312fdeee8fc1524677d085e624a4b335a",
+    "public/app.js": "eb0218257414cf13ebd89e0e24b6f19f9031848fed9a4f03b2df40b87a8edc91",
+    "public/index.html": "b388da176daac3d55e27e0e77bc4733aa2580f70c7730d6ce05f4f727f9f87c5",
+    "public/style.css": "7c403d18ad636191db0c0c5c882e82a8490225367995160bdefa6c47e0099650",
+    "scripts/evidence.mjs": "73f6fdb199925a67537169fa6c6426d0f35f7003196f98e36ee8f7d347ab1b20",
+    "scripts/ui-test.mjs": "37f523ba8a32dda876d045c87c183afba6f764ac7a98cdc20aca5383d6e0bb41",
+    "src/database.mjs": "a0f1322682fd010736741f28fe4c1b828e18e429060a0b2583c814c9ed5f176e",
+    "src/security.mjs": "5f9f029f24789218bc596ff3802e2e20a86d3aa3c662bca240368a449a00c623",
+    "src/server.mjs": "b951ee0cd4fd633f1a4502e00efbcbd23ca59464b008cc221faa4af391fbf8a7",
+    "tests/atlas.test.mjs": "a582110276b6c8804c6349dad706b76f8572043a67bb5b852f43b6cd1c473dd1"
+  },
+  "tests": {
+    "exit": 0
+  },
+  "lint": {
+    "exit": 0
+  },
+  "analysis": {
+    "files": 7,
+    "errors": 0,
+    "warnings": 13
+  }
+}
